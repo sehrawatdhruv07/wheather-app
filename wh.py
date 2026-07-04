@@ -1,6 +1,6 @@
 import requests
 
-city = input("Enter city: ")
+city = input("Enter city:")
 
 API_KEY = "e0c6318411a338a1dda4dfe1c4c8069e"
 
